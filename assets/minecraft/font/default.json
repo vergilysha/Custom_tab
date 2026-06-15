@@ -1,0 +1,67 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/owner.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u1224"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/admin.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u0915"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/creator.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u2D33"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/moder.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u2866"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/sponsor.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u1335"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/player.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        "\u2656"
+      ]
+    },
+{
+      "type": "bitmap",
+      "file": "minecraft:font/logo.png",
+      "ascent": 30,
+      "height": 30,
+      "chars": [
+        "\u1502"
+      ]
+    }
+  ]
+}

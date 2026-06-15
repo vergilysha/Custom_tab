@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "min_format": 46,
+        "max_format": 75,
+        "pack_format": 75,
+        "supported_formats": [46, 75],
+        "description": "Custom TAB Solar Wave"
+    }
+}
